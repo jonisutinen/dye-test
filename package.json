@@ -1,0 +1,33 @@
+{
+  "name": "dye-test",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "vite --port 4631 --strictPort",
+    "build": "vue-tsc --noEmit && vite build",
+    "preview": "vite preview --port 4631 --strictPort",
+    "typecheck": "vue-tsc --noEmit",
+    "test": "vitest run",
+    "mutate": "node scripts/mutate.mjs",
+    "e2e": "playwright test",
+    "verify": "npm run build && npm test && npm run mutate && npm run e2e"
+  },
+  "dependencies": {
+    "@fontsource-variable/recursive": "^5.3.1",
+    "vue": "^3.5.48"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "@vitejs/plugin-vue": "^6.1.2",
+    "typescript": "~5.9",
+    "vite": "^8.4.5",
+    "vitest": "^5.1.2",
+    "vue-tsc": "^3.4.4"
+  }
+}
