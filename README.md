@@ -63,6 +63,7 @@ The tests try every setup on every level (up to 34,560) and prove that:
 ```bash
 npm ci
 npm run dev       # http://localhost:4631
+npx playwright install chromium webkit   # once, for the browser tests
 npm run verify    # build, unit tests, mutants, browser tests
 ```
 
